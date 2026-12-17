@@ -144,4 +144,4 @@
         [ a dcat:Distribution ; dcat:downloadURL <tbox/national/legal-subject-ontology.ttl> ] ,
         # [ a dcat:Distribution ; dcat:downloadURL <tbox/national/legislation-ontology.rdf> ] ,
         [ a dcat:Distribution ; dcat:downloadURL <tbox/national/location-ontology.ttl> ] ,
-        [ a dcat:Distribution ; dcat:downloadURL <tbox/national/physical-person-ontology.ttl> ] ,
+        [ a dcat:Distribution ; dcat:downloadURL <tbox/national/physical-person-ontology.ttl> ] .
