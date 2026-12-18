@@ -139,7 +139,7 @@
         # --- tbox/national: ontológie (prefer .ttl > .rdf pre duplikáty) ---
         [ a dcat:Distribution ; dcat:downloadURL <tbox/national/education-ontology.rdf> ] ,
         [ a dcat:Distribution ; dcat:downloadURL <tbox/national/egov-ontology.ttl> ] ,
-        [ a dcat:Distribution ; dcat:downloadURL <tbox/national/finance-ontology.rdf> ] ,
+        [ a dcat:Distribution ; dcat:downloadURL <tbox/national/finance-ontology.ttl> ] ,
         [ a dcat:Distribution ; dcat:downloadURL <tbox/national/healthcare-ontology.rdf> ] ,
         [ a dcat:Distribution ; dcat:downloadURL <tbox/national/legal-subject-ontology.ttl> ] ,
         # [ a dcat:Distribution ; dcat:downloadURL <tbox/national/legislation-ontology.rdf> ] ,
