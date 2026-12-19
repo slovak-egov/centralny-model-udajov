@@ -79,7 +79,7 @@
         [ a dcat:Distribution ; dcat:downloadURL <cbox/international/licences-skos.rdf> ] ,
 
         # --- cbox/national: národné číselníky ---
-        [ a dcat:Distribution ; dcat:downloadURL <cbox/national/nuts2004.ttl> ] ,
+        [ a dcat:Distribution ; dcat:downloadURL <cbox/national/nuts-taxonomy.ttl> ] ,
         [ a dcat:Distribution ; dcat:downloadURL <cbox/national/taxonomia-dokazov.rdf> ] ,
         [ a dcat:Distribution ; dcat:downloadURL <cbox/national/taxonomia-financnych-davok.rdf> ] ,
         [ a dcat:Distribution ; dcat:downloadURL <cbox/national/taxonomia-typy-zdrojov-financovania.rdf> ] ,
