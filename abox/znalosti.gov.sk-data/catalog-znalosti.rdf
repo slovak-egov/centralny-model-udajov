@@ -59,6 +59,7 @@
     <dcat:dataset rdf:resource="https://data.gov.sk/set/codelist/CL000056/2008-10-01"/>
     <dcat:dataset rdf:resource="https://data.gov.sk/set/codelist/CL003003/2008-10-01"/>
     <dcat:dataset rdf:resource="https://data.gov.sk/set/codelist/CL010139/2015-10-15"/>
+    <dcat:dataset rdf:resource="https://data.gov.sk/def/taxonomy/evidence-type/2023-10-24"/>
     
     <dcat:dataset rdf:resource="http://publications.europa.eu/resource/authority/data-theme"/>
     <dcat:dataset rdf:resource="http://publications.europa.eu/resource/authority/file-type"/>
@@ -412,6 +413,8 @@
 
   <dcat:Dataset rdf:about="https://data.gov.sk/set/codelist/CL000056">
     <dct:type rdf:resource="http://publications.europa.eu/resource/authority/dataset-type/CODE_LIST"/>
+    <dct:title xml:lang="sk"><![CDATA[Právna forma organizácie]]></dct:title>
+    <dct:title xml:lang="en"><![CDATA[Legal type of organization]]></dct:title>
     <dcat:theme rdf:resource="http://publications.europa.eu/resource/authority/data-theme/GOVE"/>
     <dcat:hasCurrentVersion rdf:resource="https://data.gov.sk/set/codelist/CL000056/2008-10-01"/> 
 </dcat:Dataset>
@@ -429,6 +432,8 @@
  
   <dcat:Dataset rdf:about="https://data.gov.sk/set/codelist/CL003003">
     <dct:type rdf:resource="http://publications.europa.eu/resource/authority/dataset-type/CODE_LIST"/>
+    <dct:title xml:lang="sk"><![CDATA[Pohlavie]]></dct:title>
+    <dct:title xml:lang="en"><![CDATA[Sex]]></dct:title>
     <dcat:theme rdf:resource="http://publications.europa.eu/resource/authority/data-theme/GOVE"/>
     <dcat:hasCurrentVersion rdf:resource="https://data.gov.sk/set/codelist/CL003003/2008-10-01"/> 
  </dcat:Dataset>
@@ -445,6 +450,8 @@
  
    <dcat:Dataset rdf:about="https://data.gov.sk/set/codelist/CL010139">
     <dct:type rdf:resource="http://publications.europa.eu/resource/authority/dataset-type/CODE_LIST"/>
+    <dct:title xml:lang="sk"><![CDATA[Druh adresy]]></dct:title>
+    <dct:title xml:lang="en"><![CDATA[Type of addresses]]></dct:title>
     <dcat:theme rdf:resource="http://publications.europa.eu/resource/authority/data-theme/GOVE"/>
     <dcat:hasCurrentVersion rdf:resource="https://data.gov.sk/set/codelist/CL010139/2015-10-15"/> 
  </dcat:Dataset> 
@@ -454,6 +461,24 @@
     <dct:publisher rdf:resource="https://data.gov.sk/id/legal-subject/50349287"/>
     <dcat:version rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2015-10-15</dcat:version>    
     <dcat:distribution rdf:resource="https://data.gov.sk/set/codelist/CL010139/2015-10-15.ttl"/>
+    <dct:creator rdf:resource="https://data.gov.sk/id/officer/miroslav.liska@mirri.gov.sk"/>
+ </dcat:Dataset>
+ 
+ <!-- Typy potvrdení --> 
+
+  <dcat:Dataset rdf:about="https://data.gov.sk/def/taxonomy/evidence-type">
+    <dct:type rdf:resource="http://publications.europa.eu/resource/authority/dataset-type/CODE_LIST"/>
+    <dct:title xml:lang="sk"><![CDATA[Typy potvrdení (dôkazov)]]></dct:title>
+    <dct:title xml:lang="en"><![CDATA[Evidence Types]]></dct:title>
+    <dcat:theme rdf:resource="http://publications.europa.eu/resource/authority/data-theme/GOVE"/>
+    <dcat:hasCurrentVersion rdf:resource="https://data.gov.sk/def/taxonomy/evidence-type/2023-10-24"/> 
+ </dcat:Dataset>
+
+  <dcat:Dataset rdf:about="https://data.gov.sk/def/taxonomy/evidence-type/2023-10-24">
+    <prov:wasDerivedFrom rdf:resource="https://data.gov.sk/id/egov/isvs/11325"/>    
+    <dct:publisher rdf:resource="https://data.gov.sk/id/legal-subject/50349287"/>
+    <dcat:version rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2023-10-24</dcat:version>    
+    <dcat:distribution rdf:resource="https://data.gov.sk/def/taxonomy/evidence-type/2023-10-24.ttl"/>
     <dct:creator rdf:resource="https://data.gov.sk/id/officer/miroslav.liska@mirri.gov.sk"/>
  </dcat:Dataset>
  
