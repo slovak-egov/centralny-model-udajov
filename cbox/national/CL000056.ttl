@@ -1061,7 +1061,7 @@
   skos:notation "995" .
 
 <https://data.gov.sk/set/codelist/CL000056> a skos:ConceptScheme, dcat:Dataset;
-  dct:title "Legal type of organization  "@en, "Právna forma organizácie"@sk;
+  dct:title "Legal type of organization"@en, "Právna forma organizácie"@sk;
   dcat:hasCurrentVersion <https://data.gov.sk/set/codelist/CL000056/2008-10-01> .
 
 <https://data.gov.sk/set/codelist/CL000056/2008-10-01> dct:created "2021-08-11"^^xsd:date;
