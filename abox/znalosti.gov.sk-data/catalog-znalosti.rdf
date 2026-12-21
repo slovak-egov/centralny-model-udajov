@@ -171,6 +171,8 @@
   </dcat:Dataset>
 
   <dcat:Dataset rdf:about="https://data.gov.sk/def/ontology/education/2023b">
+    <dct:type rdf:resource="http://publications.europa.eu/resource/authority/dataset-type/ONTOLOGY"/>
+    <dcat:theme rdf:resource="http://publications.europa.eu/resource/authority/data-theme/GOVE"/>
     <prov:wasDerivedFrom rdf:resource="https://data.gov.sk/id/egov/isvs/11325"/>
     <dcat:version rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2023b</dcat:version>
     <dct:creator rdf:resource="https://data.gov.sk/id/officer/miroslav.liska@mirri.gov.sk"/>
@@ -189,6 +191,8 @@
   </dcat:Dataset>
 
   <dcat:Dataset rdf:about="https://data.gov.sk/def/ontology/healthcare/2023b">
+    <dct:type rdf:resource="http://publications.europa.eu/resource/authority/dataset-type/ONTOLOGY"/>
+    <dcat:theme rdf:resource="http://publications.europa.eu/resource/authority/data-theme/GOVE"/>
     <prov:wasDerivedFrom rdf:resource="https://data.gov.sk/id/egov/isvs/11325"/>
     <dcat:version rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2023b</dcat:version>
     <dct:creator rdf:resource="https://data.gov.sk/id/officer/miroslav.liska@mirri.gov.sk"/>
@@ -254,6 +258,8 @@
   </dcat:Dataset>
   
   <dcat:Dataset rdf:about="http://www.w3.org/ns/dcat/3">
+    <dct:type rdf:resource="http://publications.europa.eu/resource/authority/dataset-type/ONTOLOGY"/>
+    <dcat:theme rdf:resource="http://publications.europa.eu/resource/authority/data-theme/GOVE"/>
     <prov:wasDerivedFrom rdf:resource="https://data.gov.sk/id/egov/isvs/11325"/>
     <dcat:version rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3</dcat:version>
     <dct:publisher rdf:resource="https://www.w3.org"/>
@@ -273,6 +279,8 @@
   </dcat:Dataset>
 
   <dcat:Dataset rdf:about="https://www.w3.org/ns/shacl/2017-07-20">
+    <dct:type rdf:resource="http://publications.europa.eu/resource/authority/dataset-type/ONTOLOGY"/>
+    <dcat:theme rdf:resource="http://publications.europa.eu/resource/authority/data-theme/GOVE"/>
     <prov:wasDerivedFrom rdf:resource="https://data.gov.sk/id/egov/isvs/11325"/>
     <dcat:version rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2017-07-20</dcat:version>
     <dct:publisher rdf:resource="https://www.w3.org"/>
@@ -420,6 +428,8 @@
 </dcat:Dataset>
 
   <dcat:Dataset rdf:about="https://data.gov.sk/set/codelist/CL000056/2008-10-01">
+    <dct:type rdf:resource="http://publications.europa.eu/resource/authority/dataset-type/CODE_LIST"/>
+    <dcat:theme rdf:resource="http://publications.europa.eu/resource/authority/data-theme/GOVE"/>
     <prov:wasDerivedFrom rdf:resource="https://data.gov.sk/id/egov/isvs/63"/>    
     <dct:publisher rdf:resource="https://data.gov.sk/id/legal-subject/50349287"/>
     <dcat:version rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2008-10-01</dcat:version>    
@@ -439,6 +449,8 @@
  </dcat:Dataset>
 
  <dcat:Dataset rdf:about="https://data.gov.sk/set/codelist/CL003003/2008-10-01">
+    <dct:type rdf:resource="http://publications.europa.eu/resource/authority/dataset-type/CODE_LIST"/>
+    <dcat:theme rdf:resource="http://publications.europa.eu/resource/authority/data-theme/GOVE"/>
     <prov:wasDerivedFrom rdf:resource="https://data.gov.sk/id/egov/isvs/63"/>    
     <dct:publisher rdf:resource="https://data.gov.sk/id/legal-subject/50349287"/>
     <dcat:version rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2008-10-01</dcat:version>    
@@ -457,6 +469,8 @@
  </dcat:Dataset> 
  
   <dcat:Dataset rdf:about="https://data.gov.sk/set/codelist/CL010139/2015-10-15">
+    <dct:type rdf:resource="http://publications.europa.eu/resource/authority/dataset-type/CODE_LIST"/>
+    <dcat:theme rdf:resource="http://publications.europa.eu/resource/authority/data-theme/GOVE"/>
     <prov:wasDerivedFrom rdf:resource="https://data.gov.sk/id/egov/isvs/63"/>    
     <dct:publisher rdf:resource="https://data.gov.sk/id/legal-subject/50349287"/>
     <dcat:version rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2015-10-15</dcat:version>    
@@ -475,6 +489,8 @@
  </dcat:Dataset>
 
   <dcat:Dataset rdf:about="https://data.gov.sk/def/taxonomy/evidence-type/2023-10-24">
+    <dct:type rdf:resource="http://publications.europa.eu/resource/authority/dataset-type/CODE_LIST"/>
+    <dcat:theme rdf:resource="http://publications.europa.eu/resource/authority/data-theme/GOVE"/>
     <prov:wasDerivedFrom rdf:resource="https://data.gov.sk/id/egov/isvs/11325"/>    
     <dct:publisher rdf:resource="https://data.gov.sk/id/legal-subject/50349287"/>
     <dcat:version rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2023-10-24</dcat:version>    
@@ -596,6 +612,7 @@
 </dcat:Dataset>
   
   <dcat:Dataset rdf:about="https://data.gov.sk/set/international-organizations/2021-MM-DD">
+    <dct:type rdf:resource="http://publications.europa.eu/resource/authority/dataset-type/DIRECTORY"/>
     <dcat:version rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2021-MM-DD</dcat:version>    
     <prov:wasDerivedFrom rdf:resource="https://data.gov.sk/id/egov/isvs/11325"/>    
     <dct:publisher rdf:resource="https://data.gov.sk/id/legal-subject/50349287"/>
@@ -622,6 +639,8 @@
  </dcat:Dataset>   
 
  <dcat:Dataset rdf:about="https://data.gov.sk/set/data/agenda/2021-MM-DD">
+    <dct:type rdf:resource="http://publications.europa.eu/resource/authority/dataset-type/DIRECTORY"/>
+    <dcat:theme rdf:resource="http://publications.europa.eu/resource/authority/data-theme/GOVE"/>
     <prov:wasDerivedFrom rdf:resource="https://data.gov.sk/id/egov/isvs/63"/>    
     <dcat:version rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2021-MM-DD</dcat:version>    
     <dct:publisher rdf:resource="https://data.gov.sk/id/legal-subject/50349287"/>
@@ -640,6 +659,8 @@
  </dcat:Dataset>
 
  <dcat:Dataset rdf:about="https://data.gov.sk/set/data/rpo-reference-data/2021-MM-DD">
+    <dct:type rdf:resource="http://publications.europa.eu/resource/authority/dataset-type/DIRECTORY"/>
+    <dcat:theme rdf:resource="http://publications.europa.eu/resource/authority/data-theme/GOVE"/>
     <dcat:version rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2021-MM-DD</dcat:version>
     <prov:wasDerivedFrom rdf:resource="https://data.gov.sk/id/egov/isvs/63"/>    
     <dct:publisher rdf:resource="https://data.gov.sk/id/legal-subject/50349287"/>
@@ -659,6 +680,8 @@
  </dcat:Dataset>
 
  <dcat:Dataset rdf:about="https://data.gov.sk/set/data/isvs/2021-MM-DD">
+    <dct:type rdf:resource="http://publications.europa.eu/resource/authority/dataset-type/DIRECTORY"/>
+    <dcat:theme rdf:resource="http://publications.europa.eu/resource/authority/data-theme/GOVE"/>
     <dct:publisher rdf:resource="https://data.gov.sk/id/legal-subject/50349287"/>
     <prov:wasDerivedFrom rdf:resource="https://data.gov.sk/id/egov/isvs/63"/>    
     <dcat:version rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2021-MM-DD</dcat:version>    
@@ -679,6 +702,8 @@
  </dcat:Dataset>
  
   <dcat:Dataset rdf:about="https://data.gov.sk/set/data/public-service/2021-MM-DD">
+    <dct:type rdf:resource="http://publications.europa.eu/resource/authority/dataset-type/DIRECTORY"/>
+    <dcat:theme rdf:resource="http://publications.europa.eu/resource/authority/data-theme/GOVE"/>
     <dct:publisher rdf:resource="https://data.gov.sk/id/legal-subject/50349287"/>
     <prov:wasDerivedFrom rdf:resource="https://data.gov.sk/id/egov/isvs/63"/>    
     <dcat:version rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2021-MM-DD</dcat:version>    
@@ -705,6 +730,8 @@
  </dcat:Dataset>
  
   <dcat:Dataset rdf:about="https://data.gov.sk/def/taxonomy/nuts-sk/2004">
+    <dct:type rdf:resource="http://publications.europa.eu/resource/authority/dataset-type/TAXONOMY"/>
+    <dcat:theme rdf:resource="http://publications.europa.eu/resource/authority/data-theme/GOVE"/>
     <prov:wasDerivedFrom rdf:resource="https://data.gov.sk/id/egov/isvs/411"/>    
     <dct:publisher rdf:resource="https://data.gov.sk/id/legal-subject/00166197"/>
     <dcat:version rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2004</dcat:version>     
@@ -721,6 +748,8 @@
  </dcat:Dataset>
  
   <dcat:Dataset rdf:about="https://data.gov.sk/set/codelist/0069/2020-07-01">
+    <dct:type rdf:resource="http://publications.europa.eu/resource/authority/dataset-type/DIRECTORY"/>
+    <dcat:theme rdf:resource="http://publications.europa.eu/resource/authority/data-theme/GOVE"/>
     <prov:wasDerivedFrom rdf:resource="https://data.gov.sk/id/egov/isvs/411"/>      
     <dcat:version rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2020-07-01</dcat:version>     
     <dct:publisher rdf:resource="https://data.gov.sk/id/legal-subject/00166197"/>
@@ -746,6 +775,8 @@
  </dcat:Dataset>
  
  <dcat:Dataset rdf:about="https://data.gov.sk/set/data/usorg/2021-MM-DD">
+    <dct:type rdf:resource="http://publications.europa.eu/resource/authority/dataset-type/DIRECTORY"/>
+    <dcat:theme rdf:resource="http://publications.europa.eu/resource/authority/data-theme/GOVE"/>
     <prov:wasDerivedFrom rdf:resource="https://data.gov.sk/id/egov/isvs/420"/>     
     <dct:publisher rdf:resource="https://data.gov.sk/id/legal-subject/00166197"/>
     <dcat:version rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2021-MM-DD</dcat:version>     
@@ -772,6 +803,7 @@
  </dcat:Dataset>
 
  <dcat:Dataset rdf:about="https://data.gov.sk/set/data/usorg-headquarters/2021-MM-DD">
+    <dct:type rdf:resource="http://publications.europa.eu/resource/authority/dataset-type/DIRECTORY"/>
     <prov:wasDerivedFrom rdf:resource="https://data.gov.sk/id/egov/isvs/192"/>
     <dct:publisher rdf:resource="https://data.gov.sk/id/legal-subject/00151866"/>
     <dcat:theme rdf:resource="http://publications.europa.eu/resource/authority/data-theme/GOVE"/>
@@ -800,6 +832,8 @@
  </dcat:Dataset>
  
  <dcat:Dataset rdf:about="https://data.gov.sk/set/data/nuts-images/2021-MM-DD">
+    <dct:type rdf:resource="http://publications.europa.eu/resource/authority/dataset-type/DIRECTORY"/>
+    <dcat:theme rdf:resource="http://publications.europa.eu/resource/authority/data-theme/GOVE"/>
     <prov:wasDerivedFrom rdf:resource="https://data.gov.sk/id/egov/isvs/221"/>       
     <dct:publisher rdf:resource="https://data.gov.sk/id/legal-subject/00151866"/>
     <dcat:version rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2021-MM-DD</dcat:version>     
@@ -816,6 +850,7 @@
  </dcat:Dataset>
  
   <dcat:Dataset rdf:about="https://data.gov.sk/set/data/usorg-images/2021-MM-DD">
+    <dct:type rdf:resource="http://publications.europa.eu/resource/authority/dataset-type/DIRECTORY"/>
     <prov:wasDerivedFrom rdf:resource="https://data.gov.sk/id/egov/isvs/221"/>         
     <dct:publisher rdf:resource="https://data.gov.sk/id/legal-subject/00151866"/>
     <dcat:theme rdf:resource="http://publications.europa.eu/resource/authority/data-theme/GOVE"/>
