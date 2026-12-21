@@ -1,0 +1,1128 @@
+# Číselník CL000056 - Právna forma organizácie
+# Vygenerované z produkčnej DB znalosti.gov.sk (named graph https://data.gov.sk/id/egov/isvs/63).
+
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix schema: <http://schema.org/> .
+
+<https://data.gov.sk/def/legal-form-type/000> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Zatiaľ neurčené"@sk, "Zatiaľ neurčené"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/000> .
+
+<https://data.gov.sk/def/legal-form-type/001> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1972-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Samostatne podnikajúca fyzická osoba"@sk, "Samostatne podnikajúca fyzická osoba"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/001> .
+
+<https://data.gov.sk/def/legal-form-type/002> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1972-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Organizačná zložka podniku"@sk, "Organizačná zložka podniku"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/002> .
+
+<https://data.gov.sk/def/legal-form-type/003> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1972-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Iná právnicka osoba"@sk, "Iná právnicka osoba"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/003> .
+
+<https://data.gov.sk/def/legal-form-type/004> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1972-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Zahraničná osoba"@sk, "Zahraničná osoba"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/004> .
+
+<https://data.gov.sk/def/legal-form-type/005> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1972-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Podnik zahraničnej osoby (organizačná zložka podniku zahraničnej osoby)"@sk,
+    "Podnik zahraničnej osoby (organizačná zložka podniku zahraničnej osoby)"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/005> .
+
+<https://data.gov.sk/def/legal-form-type/006> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1972-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Rozpočtové a príspevkové organizácie"@sk, "Rozpočtové a príspevkové organizácie"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/006> .
+
+<https://data.gov.sk/def/legal-form-type/007> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1972-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Národný výbor"@sk, "Národný výbor"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/007> .
+
+<https://data.gov.sk/def/legal-form-type/008> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1972-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Obecný úrad"@sk, "Obecný úrad"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/008> .
+
+<https://data.gov.sk/def/legal-form-type/009> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1972-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Štátny podnik v oddieli Pšn"@sk, "Štátny podnik v oddieli Pšn"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/009> .
+
+<https://data.gov.sk/def/legal-form-type/100> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1993-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Fyzická osoba-príležitostne činná-zapísaná v registri daňového informačného systému"@sk,
+    "Physical person-occasionally active-entered in tax-roll"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/100> .
+
+<https://data.gov.sk/def/legal-form-type/101> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Entrepreneur-physical person-not entered in Business Register"@en,
+    "Podnikateľ-fyzická osoba-nezapísaný v obchodnom registri"@sk;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/101> .
+
+<https://data.gov.sk/def/legal-form-type/102> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Entrepreneur-physical person-entered in Business Register"@en, "Podnikateľ-fyzická osoba-zapísaný v obchodnom registri"@sk;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/102> .
+
+<https://data.gov.sk/def/legal-form-type/103> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-07-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Private farmer not entered in Business Register"@en, "Samostatne hospodáriaci roľník nezapísaný v obchodnom registri"@sk;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/103> .
+
+<https://data.gov.sk/def/legal-form-type/104> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-07-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Private farmer entered in Business Register"@en, "Samostatne hospodáriaci roľník zapísaný v obchodnom registri"@sk;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/104> .
+
+<https://data.gov.sk/def/legal-form-type/105> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Freelance occupation-physical person active on the basis of other legislation than Small Business Act"@en,
+    "Slobodné povolanie-fyzická osoba podnikajúca na základe iného ako živnostenského zákona"@sk;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/105> .
+
+<https://data.gov.sk/def/legal-form-type/106> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1992-06-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Freelance occupation-physical person active on the basis of other legislation than Small Business Act-entered in Bus.Reg."@en,
+    "Slobodné povolanie-fyzická osoba podnikajúca na základe iného ako živnostenského zákona zapísaná v obchodnom registri"@sk;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/106> .
+
+<https://data.gov.sk/def/legal-form-type/107> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1993-02-26"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Entrepreneur-physical person-not entered in Business Register, also active as Private Farmer"@en,
+    "Podnikateľ-fyzická osoba-nezapís.v OR-podnikajúca súčasne ako sam.hosp.roľník"@sk;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/107> .
+
+<https://data.gov.sk/def/legal-form-type/108> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1993-02-26"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Entrepreneur-physical person-entered in Business Register, also active as Private Farmer"@en,
+    "Podnikateľ-fyzická osoba-zapís.v OR-podnikajúca súčasne ako sam.hosp.roľník"@sk;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/108> .
+
+<https://data.gov.sk/def/legal-form-type/109> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1993-07-06"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Entrepreneur-physical person-not entered in Business Register-also active in Freelance Occupation"@en,
+    "Podnikateľ-fyzická osoba-nezapís.v OR-podnikajúca súčasne ako osoba so slobodným povolaním"@sk;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/109> .
+
+<https://data.gov.sk/def/legal-form-type/110> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1993-07-06"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Entrepreneur-physical person-entered in Business Register-also active in Freelance Occupation"@en,
+    "Podnikateľ-fyzická osoba-zapís.v OR-podnikajúca súčasne ako osoba so slobodným povolaním"@sk;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/110> .
+
+<https://data.gov.sk/def/legal-form-type/111> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Public commercial company"@en, "Verejná obchodná spoločnosť"@sk;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/111> .
+
+<https://data.gov.sk/def/legal-form-type/112> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Limited liability company"@en, "Spoločnosť s ručením obmedzeným"@sk;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/112> .
+
+<https://data.gov.sk/def/legal-form-type/113> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Komanditná spoločnosť"@sk, "Société commandite"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/113> .
+
+<https://data.gov.sk/def/legal-form-type/114> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Spoločnosť komanditná na akcie"@sk, "Spoločnosť komanditná na akcie"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/114> .
+
+<https://data.gov.sk/def/legal-form-type/115> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Spoločný podnik"@sk, "Spoločný podnik"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/115> .
+
+<https://data.gov.sk/def/legal-form-type/116> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Záujmové združenie"@sk, "Záujmové združenie"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/116> .
+
+<https://data.gov.sk/def/legal-form-type/117> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Foundation"@en, "Nadácia"@sk;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/117> .
+
+<https://data.gov.sk/def/legal-form-type/118> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1997-09-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Neinvestičný fond"@sk, "Non-investment fund"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/118> .
+
+<https://data.gov.sk/def/legal-form-type/119> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1997-08-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Nezisková organizácia"@sk, "Not profitable organization"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/119> .
+
+<https://data.gov.sk/def/legal-form-type/120> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1997-08-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Nezisková organizácia poskytujúca všeobecne prospešné služby"@sk,
+    "Non-profit organization providing community services"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/120> .
+
+<https://data.gov.sk/def/legal-form-type/121> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Akciová spoločnosť"@sk, "Joint stock company"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/121> .
+
+<https://data.gov.sk/def/legal-form-type/122> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "2004-05-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "European Economic Interest Grouping (EEIG)"@en, "Európske zoskupenie hospodárskych záujmov"@sk;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/122> .
+
+<https://data.gov.sk/def/legal-form-type/123> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "2004-11-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "European company (SE)"@en, "Európska spoločnosť"@sk;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/123> .
+
+<https://data.gov.sk/def/legal-form-type/124> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "2007-04-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "European Cooperative Society (SCE)"@en, "Európske družstvo"@sk;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/124> .
+
+<https://data.gov.sk/def/legal-form-type/125> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "2017-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Jednoduchá spoločnosť na akcie"@sk, "Simple joint stock company"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/125> .
+
+<https://data.gov.sk/def/legal-form-type/131> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-03-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Self-aided agricultural cooperative"@sk, "Self-aided agricultural cooperative"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/131> .
+
+<https://data.gov.sk/def/legal-form-type/141> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "2009-09-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Hunting organization"@en, "Poľovnícka organizácia"@sk;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/141> .
+
+<https://data.gov.sk/def/legal-form-type/201> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Poľnohospodárske družstvo"@sk, "Poľnohospodárske družstvo"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/201> .
+
+<https://data.gov.sk/def/legal-form-type/205> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1992-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Cooperative"@en, "Družstvo"@sk;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/205> .
+
+<https://data.gov.sk/def/legal-form-type/211> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Družstevný podnik poľnohospodársky"@sk, "Družstevný podnik poľnohospodársky"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/211> .
+
+<https://data.gov.sk/def/legal-form-type/231> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Výrobné družstvo"@sk, "Výrobné družstvo"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/231> .
+
+<https://data.gov.sk/def/legal-form-type/232> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Spotrebné družstvo"@sk, "Spotrebné družstvo"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/232> .
+
+<https://data.gov.sk/def/legal-form-type/233> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Bytové družstvo"@sk, "Bytové družstvo"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/233> .
+
+<https://data.gov.sk/def/legal-form-type/234> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Iné družstvo"@sk, "Iné družstvo"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/234> .
+
+<https://data.gov.sk/def/legal-form-type/241> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Družstevný podnik (s jedným zakladateľom)"@sk, "Družstevný podnik (s jedným zakladateľom)"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/241> .
+
+<https://data.gov.sk/def/legal-form-type/242> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Spoločný podnik (s viacerými zakladateľmi)"@sk, "Spoločný podnik (s viacerými zakladateľmi)"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/242> .
+
+<https://data.gov.sk/def/legal-form-type/251> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Záujmová organizácia družstiev"@sk, "Záujmová organizácia družstiev"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/251> .
+
+<https://data.gov.sk/def/legal-form-type/261> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Spoločná záujmová organizácia družstiev"@sk, "Spoločná záujmová organizácia družstiev"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/261> .
+
+<https://data.gov.sk/def/legal-form-type/271> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1992-06-11"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Association of owners of flats and non-residential premises"@en, "Spoločenstvo vlastníkov bytov a nebytových priestorov"@sk;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/271> .
+
+<https://data.gov.sk/def/legal-form-type/272> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "2013-05-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Land community"@en, "Pozemkové spoločenstvo"@sk;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/272> .
+
+<https://data.gov.sk/def/legal-form-type/273> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-08-19"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Association of participants in land readjustment"@en, "Združenie účastníkov pozemkových úprav"@sk;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/273> .
+
+<https://data.gov.sk/def/legal-form-type/301> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "State enterprise"@en, "Štátny podnik"@sk;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/301> .
+
+<https://data.gov.sk/def/legal-form-type/311> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1993-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "National Bank of Slovakia"@en, "Národná banka Slovenska"@sk;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/311> .
+
+<https://data.gov.sk/def/legal-form-type/312> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Bank - state monetary institution"@en, "Banka-štátny peňažný ústav"@sk;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/312> .
+
+<https://data.gov.sk/def/legal-form-type/321> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Budgetary organization"@en, "Rozpočtová organizácia"@sk;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/321> .
+
+<https://data.gov.sk/def/legal-form-type/331> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Organization based on state contributions"@en, "Príspevková organizácia"@sk;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/331> .
+
+<https://data.gov.sk/def/legal-form-type/332> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1996-10-23"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Organizational unit of the state-aided organization"@sk, "Organizational unit of the state-aided organization"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/332> .
+
+<https://data.gov.sk/def/legal-form-type/333> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "2018-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Public research institution"@en, "Verejná výskumná inštitúcia"@sk;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/333> .
+
+<https://data.gov.sk/def/legal-form-type/341> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Štátna hospodárska organizácia riadená okresným úradom"@sk, "Štátna hospodárska organizácia riadená okresným úradom"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/341> .
+
+<https://data.gov.sk/def/legal-form-type/343> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1990-11-21"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Obecný podnik"@sk, "Obecný podnik"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/343> .
+
+<https://data.gov.sk/def/legal-form-type/351> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1993-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Railways of the Slovak Republic"@sk, "Railways of the Slovak Republic"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/351> .
+
+<https://data.gov.sk/def/legal-form-type/381> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-06-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Fondy"@sk, "Funds"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/381> .
+
+<https://data.gov.sk/def/legal-form-type/382> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1996-08-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Public legal institution"@en, "Verejnoprávna inštitúcia"@sk;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/382> .
+
+<https://data.gov.sk/def/legal-form-type/383> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "2012-05-04"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Iná organizácia verejnej správy"@sk, "Other organization of public administration"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/383> .
+
+<https://data.gov.sk/def/legal-form-type/401> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Združenie medzinárodného obchodu"@sk, "Združenie medzinárodného obchodu"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/401> .
+
+<https://data.gov.sk/def/legal-form-type/411> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Podnik so zahraničnou majetkovou účasťou"@sk, "Podnik so zahraničnou majetkovou účasťou"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/411> .
+
+<https://data.gov.sk/def/legal-form-type/421> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Foreign person, legal unit"@en, "Zahraničná osoba, právnická osoba so sídlom mimo územia SR"@sk;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/421> .
+
+<https://data.gov.sk/def/legal-form-type/422> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "2001-06-07"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Foreign person, physical person"@en, "Zahraničná osoba, fyzická osoba s bydliskom mimo územia SR"@sk;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/422> .
+
+<https://data.gov.sk/def/legal-form-type/431> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Banka - akciová spoločnosť"@sk, "Banka - akciová spoločnosť"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/431> .
+
+<https://data.gov.sk/def/legal-form-type/432> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Sporiteľna"@sk, "Sporiteľna"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/432> .
+
+<https://data.gov.sk/def/legal-form-type/434> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1996-07-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Complementary pension funding"@en, "Doplnková dôchodková poisťovňa"@sk;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/434> .
+
+<https://data.gov.sk/def/legal-form-type/435> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Poisťovňa - štátny podnik"@sk, "Poisťovňa - štátny podnik"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/435> .
+
+<https://data.gov.sk/def/legal-form-type/436> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-06-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Insurance company - joint stock company"@sk, "Insurance company - joint stock company"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/436> .
+
+<https://data.gov.sk/def/legal-form-type/441> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Podnik zahraničného obchodu"@sk, "Podnik zahraničného obchodu"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/441> .
+
+<https://data.gov.sk/def/legal-form-type/442> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Účelová zahranično - obchodná organizácia"@sk, "Účelová zahranično - obchodná organizácia"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/442> .
+
+<https://data.gov.sk/def/legal-form-type/445> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1992-07-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Commodity Exchange"@en, "Komoditná burza"@sk;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/445> .
+
+<https://data.gov.sk/def/legal-form-type/501> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Odštepný závod alebo iná organizačná zložka podniku zapisujúca sa do obchodného registra"@sk,
+    "Odštepný závod alebo iná organizačná zložka podniku zapisujúca sa do obchodného registra"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/501> .
+
+<https://data.gov.sk/def/legal-form-type/511> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Pobočka štátneho peňažného ústavu"@sk, "Pobočka štátneho peňažného ústavu"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/511> .
+
+<https://data.gov.sk/def/legal-form-type/513> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Pobočka sporiteľne"@sk, "Pobočka sporiteľne"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/513> .
+
+<https://data.gov.sk/def/legal-form-type/514> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Oblastný závod poisťovne"@sk, "Oblastný závod poisťovne"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/514> .
+
+<https://data.gov.sk/def/legal-form-type/521> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Samostatná drobná prevádzkareň obecného úradu"@sk, "Samostatná drobná prevádzkareň obecného úradu"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/521> .
+
+<https://data.gov.sk/def/legal-form-type/531> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Oblastná organizačná jednotka ČSD"@sk, "Oblastná organizačná jednotka ČSD"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/531> .
+
+<https://data.gov.sk/def/legal-form-type/532> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Účelová organizačná jednotka ČSD"@sk, "Účelová organizačná jednotka ČSD"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/532> .
+
+<https://data.gov.sk/def/legal-form-type/533> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Špecializovaná organizačná jednotka ČSD"@sk, "Špecializovaná organizačná jednotka ČSD"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/533> .
+
+<https://data.gov.sk/def/legal-form-type/534> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Jednotka štátnej železnično - technickej inšpekcie"@sk, "Jednotka štátnej železnično - technickej inšpekcie"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/534> .
+
+<https://data.gov.sk/def/legal-form-type/535> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Jednotka zboru ozbrojenej ochrany železníc"@sk, "Jednotka zboru ozbrojenej ochrany železníc"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/535> .
+
+<https://data.gov.sk/def/legal-form-type/536> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Jednotka železničného správneho úradu"@sk, "Jednotka železničného správneho úradu"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/536> .
+
+<https://data.gov.sk/def/legal-form-type/601> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Vysoká škola"@sk, "Vysoká škola"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/601> .
+
+<https://data.gov.sk/def/legal-form-type/602> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Fakulta vysokej školy"@sk, "Fakulta vysokej školy"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/602> .
+
+<https://data.gov.sk/def/legal-form-type/603> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Iné pracovisko vysokej školy/fakulty"@sk, "Iné pracovisko vysokej školy/fakulty"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/603> .
+
+<https://data.gov.sk/def/legal-form-type/611> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Stredná škola"@sk, "Stredná škola"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/611> .
+
+<https://data.gov.sk/def/legal-form-type/621> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Základná škola"@sk, "Základná škola"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/621> .
+
+<https://data.gov.sk/def/legal-form-type/701> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Association (league, union, society, club, etc.)"@en, "Združenie (zväz, spolok, spoločnosť, klub ai.)"@sk;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/701> .
+
+<https://data.gov.sk/def/legal-form-type/702> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-06-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Insurance union"@sk, "Insurance union"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/702> .
+
+<https://data.gov.sk/def/legal-form-type/705> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Podnik alebo hospodárske zariadenie združenia"@sk, "Podnik alebo hospodárske zariadenie združenia"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/705> .
+
+<https://data.gov.sk/def/legal-form-type/711> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Political party, political movement"@en, "Politická strana, politické hnutie"@sk;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/711> .
+
+<https://data.gov.sk/def/legal-form-type/715> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Podnik alebo hospodárske zariadenie politickej strany"@sk, "Podnik alebo hospodárske zariadenie politickej strany"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/715> .
+
+<https://data.gov.sk/def/legal-form-type/721> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Cirkevná organizácia"@sk, "Ecclesiastical organization"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/721> .
+
+<https://data.gov.sk/def/legal-form-type/731> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Organizačná jednotka združenia"@sk, "Organizačná jednotka združenia"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/731> .
+
+<https://data.gov.sk/def/legal-form-type/732> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Organizačná jednotka politickej strany, politického hnutia"@sk, "Organizačná jednotka politickej strany, politického hnutia"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/732> .
+
+<https://data.gov.sk/def/legal-form-type/741> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Professional organization - professional chamber"@en, "Stavovská organizácia - profesná komora"@sk;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/741> .
+
+<https://data.gov.sk/def/legal-form-type/745> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1992-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Chamber (except professional chambers)"@en, "Komora (s výnimkou profesných komôr)"@sk;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/745> .
+
+<https://data.gov.sk/def/legal-form-type/751> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1992-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Interest association of legal persons"@en, "Záujmové združenie právnických osôb"@sk;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/751> .
+
+<https://data.gov.sk/def/legal-form-type/752> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "2001-10-25"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Interest association of physical persons without legal competence"@en,
+    "Záujmové združenie fyzických osôb bez právnej spôsobilosti"@sk;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/752> .
+
+<https://data.gov.sk/def/legal-form-type/801> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Municipality (municipal office)"@en, "Obec (obecný úrad), mesto (mestský úrad)"@sk;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/801> .
+
+<https://data.gov.sk/def/legal-form-type/802> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Krajský úrad"@sk, "Krajský úrad"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/802> .
+
+<https://data.gov.sk/def/legal-form-type/803> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "2001-12-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Office of local government (regional level)"@en, "Samosprávny kraj (úrad samosprávneho kraja)"@sk;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/803> .
+
+<https://data.gov.sk/def/legal-form-type/804> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "2008-05-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "European grouping of territorial cooperation (EGTC)"@en, "Európske zoskupenie územnej spolupráce"@sk;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/804> .
+
+<https://data.gov.sk/def/legal-form-type/901> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Diplomatic corps of foreign country"@en, "Zastupiteľské orgány iných štátov"@sk;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/901> .
+
+<https://data.gov.sk/def/legal-form-type/911> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Foreign centre for culture and information, agency for radio, press and television"@en,
+    "Zahraničné kultúrne, informačné stredisko, rozhlasová, tlačová a televízna agentúra"@sk;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/911> .
+
+<https://data.gov.sk/def/legal-form-type/921> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1991-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "International organization and association"@en, "Medzinárodné organizácie a združenia"@sk;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/921> .
+
+<https://data.gov.sk/def/legal-form-type/931> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "1995-11-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Representation of foreign legal unit"@en, "Zastúpenie zahraničnej právnickej osoby"@sk;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/931> .
+
+<https://data.gov.sk/def/legal-form-type/951> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "2001-10-25"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Local unit without legal competence"@en, "Miestna jednotka bez právnej spôsobilosti"@sk;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/951> .
+
+<https://data.gov.sk/def/legal-form-type/995> a <https://data.gov.sk/def/ontology/legal-subject/LegalFormType>;
+  schema:validFrom "2001-10-25"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL000056/2008-10-01>;
+  skos:prefLabel "Nešpecifikovaná právna forma"@sk, "Not specified legal type"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/995> .
+
+<https://data.gov.sk/id/identifier/codelist-identifier/CL000056> a adms:Identifier;
+  skos:notation "CL000056" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/000> a adms:Identifier;
+  skos:notation "000" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/001> a adms:Identifier;
+  skos:notation "001" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/002> a adms:Identifier;
+  skos:notation "002" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/003> a adms:Identifier;
+  skos:notation "003" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/004> a adms:Identifier;
+  skos:notation "004" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/005> a adms:Identifier;
+  skos:notation "005" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/006> a adms:Identifier;
+  skos:notation "006" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/007> a adms:Identifier;
+  skos:notation "007" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/008> a adms:Identifier;
+  skos:notation "008" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/009> a adms:Identifier;
+  skos:notation "009" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/100> a adms:Identifier;
+  skos:notation "100" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/101> a adms:Identifier;
+  skos:notation "101" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/102> a adms:Identifier;
+  skos:notation "102" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/103> a adms:Identifier;
+  skos:notation "103" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/104> a adms:Identifier;
+  skos:notation "104" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/105> a adms:Identifier;
+  skos:notation "105" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/106> a adms:Identifier;
+  skos:notation "106" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/107> a adms:Identifier;
+  skos:notation "107" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/108> a adms:Identifier;
+  skos:notation "108" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/109> a adms:Identifier;
+  skos:notation "109" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/110> a adms:Identifier;
+  skos:notation "110" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/111> a adms:Identifier;
+  skos:notation "111" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/112> a adms:Identifier;
+  skos:notation "112" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/113> a adms:Identifier;
+  skos:notation "113" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/114> a adms:Identifier;
+  skos:notation "114" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/115> a adms:Identifier;
+  skos:notation "115" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/116> a adms:Identifier;
+  skos:notation "116" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/117> a adms:Identifier;
+  skos:notation "117" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/118> a adms:Identifier;
+  skos:notation "118" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/119> a adms:Identifier;
+  skos:notation "119" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/120> a adms:Identifier;
+  skos:notation "120" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/121> a adms:Identifier;
+  skos:notation "121" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/122> a adms:Identifier;
+  skos:notation "122" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/123> a adms:Identifier;
+  skos:notation "123" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/124> a adms:Identifier;
+  skos:notation "124" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/125> a adms:Identifier;
+  skos:notation "125" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/131> a adms:Identifier;
+  skos:notation "131" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/141> a adms:Identifier;
+  skos:notation "141" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/201> a adms:Identifier;
+  skos:notation "201" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/205> a adms:Identifier;
+  skos:notation "205" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/211> a adms:Identifier;
+  skos:notation "211" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/231> a adms:Identifier;
+  skos:notation "231" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/232> a adms:Identifier;
+  skos:notation "232" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/233> a adms:Identifier;
+  skos:notation "233" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/234> a adms:Identifier;
+  skos:notation "234" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/241> a adms:Identifier;
+  skos:notation "241" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/242> a adms:Identifier;
+  skos:notation "242" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/251> a adms:Identifier;
+  skos:notation "251" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/261> a adms:Identifier;
+  skos:notation "261" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/271> a adms:Identifier;
+  skos:notation "271" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/272> a adms:Identifier;
+  skos:notation "272" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/273> a adms:Identifier;
+  skos:notation "273" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/301> a adms:Identifier;
+  skos:notation "301" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/311> a adms:Identifier;
+  skos:notation "311" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/312> a adms:Identifier;
+  skos:notation "312" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/321> a adms:Identifier;
+  skos:notation "321" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/331> a adms:Identifier;
+  skos:notation "331" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/332> a adms:Identifier;
+  skos:notation "332" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/333> a adms:Identifier;
+  skos:notation "333" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/341> a adms:Identifier;
+  skos:notation "341" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/343> a adms:Identifier;
+  skos:notation "343" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/351> a adms:Identifier;
+  skos:notation "351" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/381> a adms:Identifier;
+  skos:notation "381" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/382> a adms:Identifier;
+  skos:notation "382" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/383> a adms:Identifier;
+  skos:notation "383" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/401> a adms:Identifier;
+  skos:notation "401" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/411> a adms:Identifier;
+  skos:notation "411" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/421> a adms:Identifier;
+  skos:notation "421" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/422> a adms:Identifier;
+  skos:notation "422" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/431> a adms:Identifier;
+  skos:notation "431" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/432> a adms:Identifier;
+  skos:notation "432" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/434> a adms:Identifier;
+  skos:notation "434" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/435> a adms:Identifier;
+  skos:notation "435" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/436> a adms:Identifier;
+  skos:notation "436" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/441> a adms:Identifier;
+  skos:notation "441" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/442> a adms:Identifier;
+  skos:notation "442" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/445> a adms:Identifier;
+  skos:notation "445" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/501> a adms:Identifier;
+  skos:notation "501" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/511> a adms:Identifier;
+  skos:notation "511" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/513> a adms:Identifier;
+  skos:notation "513" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/514> a adms:Identifier;
+  skos:notation "514" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/521> a adms:Identifier;
+  skos:notation "521" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/531> a adms:Identifier;
+  skos:notation "531" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/532> a adms:Identifier;
+  skos:notation "532" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/533> a adms:Identifier;
+  skos:notation "533" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/534> a adms:Identifier;
+  skos:notation "534" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/535> a adms:Identifier;
+  skos:notation "535" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/536> a adms:Identifier;
+  skos:notation "536" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/601> a adms:Identifier;
+  skos:notation "601" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/602> a adms:Identifier;
+  skos:notation "602" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/603> a adms:Identifier;
+  skos:notation "603" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/611> a adms:Identifier;
+  skos:notation "611" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/621> a adms:Identifier;
+  skos:notation "621" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/701> a adms:Identifier;
+  skos:notation "701" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/702> a adms:Identifier;
+  skos:notation "702" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/705> a adms:Identifier;
+  skos:notation "705" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/711> a adms:Identifier;
+  skos:notation "711" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/715> a adms:Identifier;
+  skos:notation "715" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/721> a adms:Identifier;
+  skos:notation "721" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/731> a adms:Identifier;
+  skos:notation "731" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/732> a adms:Identifier;
+  skos:notation "732" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/741> a adms:Identifier;
+  skos:notation "741" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/745> a adms:Identifier;
+  skos:notation "745" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/751> a adms:Identifier;
+  skos:notation "751" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/752> a adms:Identifier;
+  skos:notation "752" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/801> a adms:Identifier;
+  skos:notation "801" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/802> a adms:Identifier;
+  skos:notation "802" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/803> a adms:Identifier;
+  skos:notation "803" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/804> a adms:Identifier;
+  skos:notation "804" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/901> a adms:Identifier;
+  skos:notation "901" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/911> a adms:Identifier;
+  skos:notation "911" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/921> a adms:Identifier;
+  skos:notation "921" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/931> a adms:Identifier;
+  skos:notation "931" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/951> a adms:Identifier;
+  skos:notation "951" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/995> a adms:Identifier;
+  skos:notation "995" .
+
+<https://data.gov.sk/set/codelist/CL000056> a skos:ConceptScheme, dcat:Dataset;
+  dct:title "Legal type of organization  "@en, "Právna forma organizácie"@sk;
+  dcat:hasCurrentVersion <https://data.gov.sk/set/codelist/CL000056/2008-10-01> .
+
+<https://data.gov.sk/set/codelist/CL000056/2008-10-01> dct:created "2021-08-11"^^xsd:date;
+  dct:publisher <https://data.gov.sk/id/legal-subject/50349287>;
+  schema:validFrom "2008-10-01"^^xsd:date;
+  skos:hasTopConcept <https://data.gov.sk/def/legal-form-type/000>, <https://data.gov.sk/def/legal-form-type/001>,
+    <https://data.gov.sk/def/legal-form-type/002>, <https://data.gov.sk/def/legal-form-type/003>,
+    <https://data.gov.sk/def/legal-form-type/004>, <https://data.gov.sk/def/legal-form-type/005>,
+    <https://data.gov.sk/def/legal-form-type/006>, <https://data.gov.sk/def/legal-form-type/007>,
+    <https://data.gov.sk/def/legal-form-type/008>, <https://data.gov.sk/def/legal-form-type/009>,
+    <https://data.gov.sk/def/legal-form-type/100>, <https://data.gov.sk/def/legal-form-type/101>,
+    <https://data.gov.sk/def/legal-form-type/102>, <https://data.gov.sk/def/legal-form-type/103>,
+    <https://data.gov.sk/def/legal-form-type/104>, <https://data.gov.sk/def/legal-form-type/105>,
+    <https://data.gov.sk/def/legal-form-type/106>, <https://data.gov.sk/def/legal-form-type/107>,
+    <https://data.gov.sk/def/legal-form-type/108>, <https://data.gov.sk/def/legal-form-type/109>,
+    <https://data.gov.sk/def/legal-form-type/110>, <https://data.gov.sk/def/legal-form-type/111>,
+    <https://data.gov.sk/def/legal-form-type/112>, <https://data.gov.sk/def/legal-form-type/113>,
+    <https://data.gov.sk/def/legal-form-type/114>, <https://data.gov.sk/def/legal-form-type/115>,
+    <https://data.gov.sk/def/legal-form-type/116>, <https://data.gov.sk/def/legal-form-type/117>,
+    <https://data.gov.sk/def/legal-form-type/118>, <https://data.gov.sk/def/legal-form-type/119>,
+    <https://data.gov.sk/def/legal-form-type/120>, <https://data.gov.sk/def/legal-form-type/121>,
+    <https://data.gov.sk/def/legal-form-type/122>, <https://data.gov.sk/def/legal-form-type/123>,
+    <https://data.gov.sk/def/legal-form-type/124>, <https://data.gov.sk/def/legal-form-type/125>,
+    <https://data.gov.sk/def/legal-form-type/131>, <https://data.gov.sk/def/legal-form-type/141>,
+    <https://data.gov.sk/def/legal-form-type/201>, <https://data.gov.sk/def/legal-form-type/205>,
+    <https://data.gov.sk/def/legal-form-type/211>, <https://data.gov.sk/def/legal-form-type/231>,
+    <https://data.gov.sk/def/legal-form-type/232>, <https://data.gov.sk/def/legal-form-type/233>,
+    <https://data.gov.sk/def/legal-form-type/234>, <https://data.gov.sk/def/legal-form-type/241>,
+    <https://data.gov.sk/def/legal-form-type/242>, <https://data.gov.sk/def/legal-form-type/251>,
+    <https://data.gov.sk/def/legal-form-type/261>, <https://data.gov.sk/def/legal-form-type/271>,
+    <https://data.gov.sk/def/legal-form-type/272>, <https://data.gov.sk/def/legal-form-type/273>,
+    <https://data.gov.sk/def/legal-form-type/301>, <https://data.gov.sk/def/legal-form-type/311>,
+    <https://data.gov.sk/def/legal-form-type/312>, <https://data.gov.sk/def/legal-form-type/321>,
+    <https://data.gov.sk/def/legal-form-type/331>, <https://data.gov.sk/def/legal-form-type/332>,
+    <https://data.gov.sk/def/legal-form-type/333>, <https://data.gov.sk/def/legal-form-type/341>,
+    <https://data.gov.sk/def/legal-form-type/343>, <https://data.gov.sk/def/legal-form-type/351>,
+    <https://data.gov.sk/def/legal-form-type/381>, <https://data.gov.sk/def/legal-form-type/382>,
+    <https://data.gov.sk/def/legal-form-type/383>, <https://data.gov.sk/def/legal-form-type/401>,
+    <https://data.gov.sk/def/legal-form-type/411>, <https://data.gov.sk/def/legal-form-type/421>,
+    <https://data.gov.sk/def/legal-form-type/422>, <https://data.gov.sk/def/legal-form-type/431>,
+    <https://data.gov.sk/def/legal-form-type/432>, <https://data.gov.sk/def/legal-form-type/434>,
+    <https://data.gov.sk/def/legal-form-type/435>, <https://data.gov.sk/def/legal-form-type/436>,
+    <https://data.gov.sk/def/legal-form-type/441>, <https://data.gov.sk/def/legal-form-type/442>,
+    <https://data.gov.sk/def/legal-form-type/445>, <https://data.gov.sk/def/legal-form-type/501>,
+    <https://data.gov.sk/def/legal-form-type/511>, <https://data.gov.sk/def/legal-form-type/513>,
+    <https://data.gov.sk/def/legal-form-type/514>, <https://data.gov.sk/def/legal-form-type/521>,
+    <https://data.gov.sk/def/legal-form-type/531>, <https://data.gov.sk/def/legal-form-type/532>,
+    <https://data.gov.sk/def/legal-form-type/533>, <https://data.gov.sk/def/legal-form-type/534>,
+    <https://data.gov.sk/def/legal-form-type/535>, <https://data.gov.sk/def/legal-form-type/536>,
+    <https://data.gov.sk/def/legal-form-type/601>, <https://data.gov.sk/def/legal-form-type/602>,
+    <https://data.gov.sk/def/legal-form-type/603>, <https://data.gov.sk/def/legal-form-type/611>,
+    <https://data.gov.sk/def/legal-form-type/621>, <https://data.gov.sk/def/legal-form-type/701>,
+    <https://data.gov.sk/def/legal-form-type/702>, <https://data.gov.sk/def/legal-form-type/705>,
+    <https://data.gov.sk/def/legal-form-type/711>, <https://data.gov.sk/def/legal-form-type/715>,
+    <https://data.gov.sk/def/legal-form-type/721>, <https://data.gov.sk/def/legal-form-type/731>,
+    <https://data.gov.sk/def/legal-form-type/732>, <https://data.gov.sk/def/legal-form-type/741>,
+    <https://data.gov.sk/def/legal-form-type/745>, <https://data.gov.sk/def/legal-form-type/751>,
+    <https://data.gov.sk/def/legal-form-type/752>, <https://data.gov.sk/def/legal-form-type/801>,
+    <https://data.gov.sk/def/legal-form-type/802>, <https://data.gov.sk/def/legal-form-type/803>,
+    <https://data.gov.sk/def/legal-form-type/804>, <https://data.gov.sk/def/legal-form-type/901>,
+    <https://data.gov.sk/def/legal-form-type/911>, <https://data.gov.sk/def/legal-form-type/921>,
+    <https://data.gov.sk/def/legal-form-type/931>, <https://data.gov.sk/def/legal-form-type/951>,
+    <https://data.gov.sk/def/legal-form-type/995>;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-identifier/CL000056> .

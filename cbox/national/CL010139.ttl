@@ -1,0 +1,127 @@
+# Číselník CL010139 - Druh adresy
+# Vygenerované z produkčnej DB znalosti.gov.sk (named graph https://data.gov.sk/id/egov/isvs/63).
+
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix adms: <http://www.w3.org/ns/adms#> .
+@prefix schema: <http://schema.org/> .
+
+<https://data.gov.sk/def/address-type/100001> a <https://data.gov.sk/def/ontology/location/AddressType>;
+  schema:validFrom "1949-04-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL010139/2015-10-15>;
+  skos:prefLabel "Permanent address"@en, "Trvalý pobyt"@sk;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/100001> .
+
+<https://data.gov.sk/def/address-type/100002> a <https://data.gov.sk/def/ontology/location/AddressType>;
+  schema:validFrom "1958-03-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL010139/2015-10-15>;
+  skos:prefLabel "Prechodný pobyt"@sk, "Temporary address"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/100002> .
+
+<https://data.gov.sk/def/address-type/100003> a <https://data.gov.sk/def/ontology/location/AddressType>;
+  schema:validFrom "2000-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL010139/2015-10-15>;
+  skos:prefLabel "Foreign residence"@en, "Pobyt v zahraničí"@sk;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/100003> .
+
+<https://data.gov.sk/def/address-type/100004> a <https://data.gov.sk/def/ontology/location/AddressType>;
+  schema:validFrom "2002-04-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL010139/2015-10-15>;
+  skos:prefLabel "Tolerated residence"@en, "Tolerovaný pobyt"@sk;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/100004> .
+
+<https://data.gov.sk/def/address-type/100005> a <https://data.gov.sk/def/ontology/location/AddressType>;
+  schema:validFrom "2023-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL010139/2015-10-15>;
+  skos:prefLabel "Obvyklý pobyt"@sk, "Obvyklý pobyt"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/100005> .
+
+<https://data.gov.sk/def/address-type/100101> a <https://data.gov.sk/def/ontology/location/AddressType>;
+  schema:validFrom "1876-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL010139/2015-10-15>;
+  skos:prefLabel "Corporate body seat"@en, "Sídlo právnickej osoby"@sk;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/100101> .
+
+<https://data.gov.sk/def/address-type/100102> a <https://data.gov.sk/def/ontology/location/AddressType>;
+  schema:validFrom "1876-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL010139/2015-10-15>;
+  skos:prefLabel "Miesto podnikania fyzickej osoby"@sk, "Place of business of natural person"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/100102> .
+
+<https://data.gov.sk/def/address-type/100103> a <https://data.gov.sk/def/ontology/location/AddressType>;
+  schema:validFrom "1992-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL010139/2015-10-15>;
+  skos:prefLabel "Business premises"@en, "Prevádzkáreň"@sk;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/100103> .
+
+<https://data.gov.sk/def/address-type/100104> a <https://data.gov.sk/def/ontology/location/AddressType>;
+  schema:validFrom "2013-07-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL010139/2015-10-15>;
+  skos:prefLabel "Address of specialized activity performance location"@en, "Adresa miesta výkonu odbornej činnosti"@sk;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/100104> .
+
+<https://data.gov.sk/def/address-type/100201> a <https://data.gov.sk/def/ontology/location/AddressType>;
+  schema:validFrom "2005-01-01"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL010139/2015-10-15>;
+  skos:prefLabel "Miesto prevádzkovania zdravotníckeho zariadenia"@sk, "Place of running a healthcare facility"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/100201> .
+
+<https://data.gov.sk/def/address-type/200001> a <https://data.gov.sk/def/ontology/location/AddressType>;
+  schema:validFrom "1918-10-28"^^xsd:date;
+  skos:inScheme <https://data.gov.sk/set/codelist/CL010139/2015-10-15>;
+  skos:prefLabel "Kontaktná adresa"@sk, " Contact address"@en;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-item-identifier/200001> .
+
+<https://data.gov.sk/id/identifier/codelist-identifier/CL010139> a adms:Identifier;
+  skos:notation "CL010139" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/100001> a adms:Identifier;
+  skos:notation "100001" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/100002> a adms:Identifier;
+  skos:notation "100002" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/100003> a adms:Identifier;
+  skos:notation "100003" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/100004> a adms:Identifier;
+  skos:notation "100004" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/100005> a adms:Identifier;
+  skos:notation "100005" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/100101> a adms:Identifier;
+  skos:notation "100101" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/100102> a adms:Identifier;
+  skos:notation "100102" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/100103> a adms:Identifier;
+  skos:notation "100103" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/100104> a adms:Identifier;
+  skos:notation "100104" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/100201> a adms:Identifier;
+  skos:notation "100201" .
+
+<https://data.gov.sk/id/identifier/codelist-item-identifier/200001> a adms:Identifier;
+  skos:notation "200001" .
+
+<https://data.gov.sk/set/codelist/CL010139> a skos:ConceptScheme, dcat:Dataset;
+  dct:title "Druh adresy"@sk, "Type of addresses"@en;
+  dcat:hasCurrentVersion <https://data.gov.sk/set/codelist/CL010139/2015-10-15> .
+
+<https://data.gov.sk/set/codelist/CL010139/2015-10-15> dct:created "2021-08-11"^^xsd:date;
+  dct:publisher <https://data.gov.sk/id/legal-subject/50349287>;
+  schema:validFrom "2015-10-15"^^xsd:date;
+  skos:hasTopConcept <https://data.gov.sk/def/address-type/100001>, <https://data.gov.sk/def/address-type/100002>,
+    <https://data.gov.sk/def/address-type/100003>, <https://data.gov.sk/def/address-type/100004>,
+    <https://data.gov.sk/def/address-type/100005>, <https://data.gov.sk/def/address-type/100101>,
+    <https://data.gov.sk/def/address-type/100102>, <https://data.gov.sk/def/address-type/100103>,
+    <https://data.gov.sk/def/address-type/100104>, <https://data.gov.sk/def/address-type/100201>,
+    <https://data.gov.sk/def/address-type/200001>;
+  adms:identifier <https://data.gov.sk/id/identifier/codelist-identifier/CL010139> .

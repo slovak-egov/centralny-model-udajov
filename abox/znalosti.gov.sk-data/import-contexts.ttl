@@ -83,10 +83,12 @@
         [ a dcat:Distribution ; dcat:downloadURL <cbox/national/taxonomia-dokazov.rdf> ] ,
         [ a dcat:Distribution ; dcat:downloadURL <cbox/national/taxonomia-financnych-davok.rdf> ] ,
         [ a dcat:Distribution ; dcat:downloadURL <cbox/national/taxonomia-typy-zdrojov-financovania.rdf> ] ,
-        [ a dcat:Distribution ; dcat:downloadURL <cbox/national/tezaurus-it-zakonov.rdf> ] .
+        [ a dcat:Distribution ; dcat:downloadURL <cbox/national/tezaurus-it-zakonov.rdf> ] ,
+        [ a dcat:Distribution ; dcat:downloadURL <cbox/national/CL000056.ttl> ] ,
+        [ a dcat:Distribution ; dcat:downloadURL <cbox/national/CL003003.ttl> ] ,
+        [ a dcat:Distribution ; dcat:downloadURL <cbox/national/CL010139.ttl> ] .
         # [ a dcat:Distribution ; dcat:downloadURL <cbox/national/CL000062.jsonld> ] ,
         # [ a dcat:Distribution ; dcat:downloadURL <cbox/national/CL000063.jsonld> ] ,
-        # [ a dcat:Distribution ; dcat:downloadURL <cbox/national/CL003003.ttl> ] ,
         # [ a dcat:Distribution ; dcat:downloadURL <cbox/national/CL004001.jsonld> ] ,
         # [ a dcat:Distribution ; dcat:downloadURL <cbox/national/CL004002.jsonld> ] ,
         # [ a dcat:Distribution ; dcat:downloadURL <cbox/national/CL004003.jsonld> ] ,
